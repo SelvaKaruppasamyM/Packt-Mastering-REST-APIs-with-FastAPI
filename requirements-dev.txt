@@ -1,0 +1,9 @@
+ruff
+black
+isort
+httpx2
+pytest
+sqlalchemy
+databases[aiosqlite]
+python-dotenv
+python-dotenv
